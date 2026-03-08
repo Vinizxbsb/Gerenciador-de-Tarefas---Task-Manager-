@@ -66,11 +66,11 @@ README.md → documentação do projeto
 
 Clone o repositório
 
-git clone https://github.com/seu-usuario/nome-do-repositorio.git
+git clone https://github.com/Vinizxbsb/Gerenciador-de-Tarefas---Task-Manager-.git
 
 Entre na pasta do projeto
 
-cd nome-do-repositorio
+cd Gerenciador-de-Tarefas---Task-Manager
 
 Execute o programa
 
